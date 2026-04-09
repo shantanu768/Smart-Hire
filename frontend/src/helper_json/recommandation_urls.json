@@ -1,0 +1,593 @@
+{
+    "python": {
+        "Platforms": [
+            "https://www.codecademy.com/learn/learn-python-3",
+            "https://www.freecodecamp.org/learn/scientific-computing-with-python/",
+            "https://www.khanacademy.org/computing/computer-programming/python",
+            "https://www.w3schools.com/python/",
+            "https://docs.python.org/3/tutorial/",
+            "https://developers.google.com/edu/python/",
+            "https://www.datacamp.com/courses/intro-to-python-for-data-science"
+        ],
+        "Documentation": [
+            "https://docs.python.org/3/",
+            "https://realpython.com/"
+        ],
+        "Practice": [
+            "https://www.hackerrank.com/domains/python",
+            "https://leetcode.com/problems/tag/python/",
+            "https://www.codewars.com/collections/python",
+            "https://projecteuler.net/"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/learnpython/"
+        ]
+    },
+    "java": {
+        "Platforms": [
+            "https://docs.oracle.com/en/java/javase/19/docs/api/index.html",
+            "https://www.codecademy.com/learn/learn-java",
+            "https://www.udemy.com/topic/java-programming-language/",
+            "https://www.coursera.org/courses?query=java"
+        ],
+        "Documentation": [
+            "https://docs.oracle.com/en/java/"
+        ],
+        "Practice": [
+            "https://www.hackerrank.com/domains/java",
+            "https://leetcode.com/problems/tag/java/",
+            "https://www.codewars.com/collections/java"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/java/"
+        ]
+    },
+    "javascript": {
+        "Platforms": [
+            "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/",
+            "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+            "https://eloquentjavascript.net/",
+            "https://javascript.info/",
+            "https://www.codecademy.com/learn/learn-javascript"
+        ],
+        "Frameworks": [
+            "https://reactjs.org/",
+            "https://reactjs.org/tutorial/tutorial.html",
+            "https://angular.io/",
+            "https://angular.io/tutorial",
+            "https://vuejs.org/",
+            "https://vuejs.org/guide/"
+        ],
+        "Practice": [
+            "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/projects/",
+            "https://leetcode.com/problems/tag/javascript/",
+            "https://www.codewars.com/collections/javascript",
+            "https://www.frontendmentor.io/"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/javascript/"
+        ]
+    },
+    "git": {
+        "Platforms": [
+            "https://lab.github.com/",
+            "https://www.atlassian.com/git/tutorials",
+            "https://git-scm.com/doc/"
+        ],
+        "Tools": [
+            "https://desktop.github.com/",
+            "https://www.gitkraken.com/",
+            "https://www.sourcetreeapp.com/"
+        ],
+        "Practice": [
+            "https://github.com/explore",
+            "Personal Projects"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://github.com/community/community"
+        ]
+    },
+    "data science": {
+        "Platforms": [
+            "https://www.coursera.org/specializations/jhu-data-science",
+            "https://www.edx.org/course/subject/data-science",
+            "https://www.kaggle.com/learn"
+        ],
+        "Tools": [
+            "https://pandas.pydata.org/",
+            "https://numpy.org/",
+            "https://scikit-learn.org/stable/",
+            "https://www.r-project.org/",
+            "https://jupyter.org/"
+        ],
+        "Datasets": [
+            "https://www.kaggle.com/datasets",
+            "https://archive.ics.uci.edu/ml/index.php"
+        ],
+        "Community": [
+            "https://www.kaggle.com/discussions",
+            "https://www.reddit.com/r/datascience/"
+        ]
+    },
+    "cloud computing": {
+        "Platforms": [
+            "https://aws.amazon.com/education/awseducate/",
+            "https://cloud.google.com/training/",
+            "https://azure.microsoft.com/en-us/free/fundamentals/"
+        ],
+        "Services": [
+            "https://aws.amazon.com/free/",
+            "https://cloud.google.com/free/",
+            "https://azure.microsoft.com/en-us/free/"
+        ],
+        "Documentation": [
+            "https://aws.amazon.com/documentation/",
+            "https://cloud.google.com/docs/",
+            "https://docs.microsoft.com/en-us/azure/"
+        ]
+    },
+    "c++": {
+        "Platforms": [
+            "https://www.cplusplus.com/doc/",
+            "https://www.learncpp.com/",
+            "https://www.w3schools.com/cpp/"
+        ],
+        "Documentation": [
+            "https://en.cppreference.com/"
+        ],
+        "Practice": [
+            "https://www.hackerrank.com/domains/cpp",
+            "https://leetcode.com/problems/tag/c++/",
+            "https://www.codewars.com/collections/c++"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/cpp/"
+        ]
+    },
+    "c#": {
+        "Platforms": [
+            "https://docs.microsoft.com/en-us/dotnet/csharp/",
+            "https://www.w3schools.com/cs/"
+        ],
+        "Documentation": [
+            "https://docs.microsoft.com/en-us/dotnet/csharp/"
+        ],
+        "Practice": [
+            "https://www.hackerrank.com/domains/csharp",
+            "https://leetcode.com/problems/tag/c-sharp/",
+            "https://www.codewars.com/collections/csharp"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/csharp/"
+        ]
+    },
+    "go": {
+        "Platforms": [
+            "https://go.dev/tour/",
+            "https://www.w3schools.com/go/"
+        ],
+        "Documentation": [
+            "https://go.dev/doc/"
+        ],
+        "Practice": [
+            "https://www.hackerrank.com/domains/go",
+            "https://leetcode.com/problems/tag/go/",
+            "https://www.codewars.com/collections/go"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/golang/"
+        ]
+    },
+    "ruby": {
+        "Platforms": [
+            "https://www.ruby-lang.org/en/",
+            "https://www.codecademy.com/learn/learn-ruby",
+            "https://www.learncodethehardway.org/ruby/"
+        ],
+        "Documentation": [
+            "https://ruby-doc.org/"
+        ],
+        "Practice": [
+            "https://www.hackerrank.com/domains/ruby",
+            "https://leetcode.com/problems/tag/ruby/",
+            "https://www.codewars.com/collections/ruby"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/ruby/"
+        ]
+    },
+    "sql": {
+        "Platforms": [
+            "https://www.codecademy.com/learn/learn-sql",
+            "https://www.sqlcourse.com/",
+            "https://sqlzoo.net/",
+            "https://www.w3schools.com/sql/",
+            "https://www.khanacademy.org/computing/computer-programming/sql"
+        ],
+        "Documentation": [
+            "https://dev.mysql.com/doc/",
+            "https://docs.microsoft.com/en-us/sql/sql-server/",
+            "https://www.postgresql.org/docs/"
+        ],
+        "Practice": [
+            "https://www.hackerrank.com/domains/sql",
+            "https://leetcode.com/problemset/database/",
+            "https://www.sql-ex.ru/"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/SQL/"
+        ]
+    },
+    "devops": {
+        "Platforms": [
+            "https://www.edx.org/course/introduction-to-devops",
+            "https://www.coursera.org/specializations/devops",
+            "https://www.udemy.com/course/devops-tutorial/"
+        ],
+        "Tools": [
+            "https://www.docker.com/",
+            "https://kubernetes.io/",
+            "https://www.jenkins.io/"
+        ],
+        "Practice": [
+            "https://www.katacoda.com/courses/devops",
+            "https://www.hands-on.cloud/"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/devops/"
+        ]
+    },
+    "machine learning": {
+        "Platforms": [
+            "https://www.coursera.org/learn/machine-learning",
+            "https://www.udacity.com/course/intro-to-machine-learning--ud120",
+            "https://www.edx.org/course/machine-learning"
+        ],
+        "Frameworks": [
+            "https://www.tensorflow.org/",
+            "https://pytorch.org/",
+            "https://scikit-learn.org/stable/"
+        ],
+        "Practice": [
+            "https://www.kaggle.com/",
+            "https://www.hackerearth.com/challenges/competitive/machine-learning/"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/MachineLearning/"
+        ]
+    },
+    "cybersecurity": {
+        "Platforms": [
+            "https://www.cybrary.it/",
+            "https://www.coursera.org/specializations/it-security",
+            "https://www.udemy.com/course/the-complete-cyber-security-course/"
+        ],
+        "Tools": [
+            "https://www.wireshark.org/",
+            "https://www.kali.org/",
+            "https://nmap.org/"
+        ],
+        "Practice": [
+            "https://www.hackthebox.eu/",
+            "https://www.root-me.org/",
+            "https://overthewire.org/wargames/"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/cybersecurity/"
+        ]
+    },
+    "web development": {
+        "Platforms": [
+            "https://www.freecodecamp.org/",
+            "https://www.theodinproject.com/",
+            "https://www.codecademy.com/catalog/all"
+        ],
+        "Documentation": [
+            "https://developer.mozilla.org/en-US/",
+            "https://www.w3.org/"
+        ],
+        "Practice": [
+            "https://www.frontendmentor.io/",
+            "https://exercism.io/tracks/javascript"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/webdev/"
+        ]
+    },
+    "mobile development": {
+        "Platforms": [
+            "https://developer.android.com/courses",
+            "https://developer.apple.com/learn/curriculum/"
+        ],
+        "Frameworks": [
+            "https://flutter.dev/",
+            "https://reactnative.dev/",
+            "https://developer.android.com/studio"
+        ],
+        "Practice": [
+            "https://www.udemy.com/course/ios-13-app-development-bootcamp/",
+            "https://www.udemy.com/course/the-complete-android-10-developer-course/"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/androiddev/",
+            "https://www.reddit.com/r/iOSProgramming/"
+        ]
+    },
+    "artificial intelligence": {
+        "Platforms": [
+            "https://www.coursera.org/learn/ai-for-everyone",
+            "https://www.edx.org/course/artificial-intelligence-ai",
+            "https://www.udacity.com/course/intro-to-artificial-intelligence--cs271"
+        ],
+        "Frameworks": [
+            "https://www.tensorflow.org/",
+            "https://pytorch.org/",
+            "https://keras.io/"
+        ],
+        "Practice": [
+            "https://www.kaggle.com/",
+            "https://www.hackerearth.com/challenges/competitive/artificial-intelligence/"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/artificial/"
+        ]
+    },
+    "blockchain": {
+        "Platforms": [
+            "https://www.coursera.org/specializations/blockchain",
+            "https://www.edx.org/course/blockchain-fundamentals",
+            "https://www.udemy.com/course/blockchain-and-cryptocurrency-explained/"
+        ],
+        "Documentation": [
+            "https://ethereum.org/en/developers/docs/",
+            "https://bitcoin.org/en/developer-documentation"
+        ],
+        "Practice": [
+            "https://cryptozombies.io/",
+            "https://www.dappuniversity.com/articles/ethereum-dapp-tutorial"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/blockchain/"
+        ]
+    },
+    "ui/ux design": {
+        "Platforms": [
+            "https://www.coursera.org/specializations/ui-ux-design",
+            "https://www.edx.org/course/introduction-to-user-experience",
+            "https://www.udemy.com/course/ui-ux-design-principles/"
+        ],
+        "Tools": [
+            "https://www.adobe.com/products/xd.html",
+            "https://www.sketch.com/",
+            "https://www.figma.com/"
+        ],
+        "Practice": [
+            "https://www.uxtools.co/challenges",
+            "https://www.dailyui.co/"
+        ],
+        "Community": [
+            "https://www.reddit.com/r/userexperience/",
+            "https://www.reddit.com/r/UXDesign/"
+        ]
+    },
+    "networking": {
+        "Platforms": [
+            "https://www.coursera.org/specializations/computer-networking",
+            "https://www.edx.org/course/introduction-to-computer-networking",
+            "https://www.udemy.com/course/the-complete-networking-fundamentals-course/"
+        ],
+        "Documentation": [
+            "https://www.cisco.com/c/en/us/support/index.html",
+            "https://learn.microsoft.com/en-us/windows-server/networking/",
+            "https://www.geeksforgeeks.org/basics-computer-networking/"
+        ],
+        "Practice": [
+            "https://netacad.com/",
+            "https://nmap.org/book/",
+            "https://www.hackthebox.com/"
+        ],
+        "Community": [
+            "https://stackoverflow.com/",
+            "https://www.reddit.com/r/networking/"
+        ]
+    },
+    "emotional intelligence": {
+        "Platforms": [
+          "https://www.coursera.org/learn/emotional-intelligence",
+          "https://www.udemy.com/course/emotional-intelligence-at-work/",
+          "https://www.edx.org/course/developing-your-emotional-intelligence"
+        ],
+        "Books": [
+          "https://www.goodreads.com/book/show/26329.Emotional_Intelligence",
+          "https://www.amazon.com/Emotional-Intelligence-2-0-Travis-Bradberry/dp/0974320625"
+        ],
+        "Practice": [
+          "https://greatergood.berkeley.edu/quizzes/take_quiz/emotional_intelligence",
+          "https://www.skillsyouneed.com/ps/emotional-intelligence.html"
+        ],
+        "Community": [
+          "https://www.reddit.com/r/emotionalintelligence/",
+          "https://www.linkedin.com/groups/12930299/"
+        ]
+      },
+      "resume writing": {
+        "Platforms": [
+          "https://www.coursera.org/learn/resume-writing",
+          "https://resumegenius.com/",
+          "https://zety.com/resume-builder"
+        ],
+        "Templates": [
+          "https://novoresume.com/",
+          "https://www.canva.com/resumes/"
+        ],
+        "Practice": [
+          "https://resumeworded.com/",
+          "https://enhancv.com/resume-check/"
+        ],
+        "Community": [
+          "https://www.reddit.com/r/resumes/",
+          "https://www.linkedin.com/groups/3851283/"
+        ]
+      },
+      "interview preparation": {
+        "Platforms": [
+          "https://www.pramp.com/",
+          "https://interviewing.io/",
+          "https://www.coursera.org/learn/interview-preparation"
+        ],
+        "Guides": [
+          "https://www.indeed.com/career-advice/interviewing",
+          "https://www.glassdoor.com/Interview/index.htm"
+        ],
+        "Practice": [
+          "https://leetcode.com/interview/",
+          "https://careercup.com/"
+        ],
+        "Community": [
+          "https://www.reddit.com/r/cscareerquestions/",
+          "https://www.linkedin.com/groups/74194/"
+        ]
+      },
+      "time management": {
+        "Platforms": [
+          "https://www.coursera.org/learn/work-smarter-not-harder",
+          "https://www.udemy.com/course/productivity-and-time-management-for-the-overwhelmed/",
+          "https://todoist.com/productivity-methods"
+        ],
+        "Books": [
+          "https://www.goodreads.com/book/show/387024.Time_Management_for_System_Administrators",
+          "https://www.amazon.com/Getting-Things-Done-Stress-Free-Productivity/dp/0142000280"
+        ],
+        "Practice": [
+          "https://pomofocus.io/",
+          "https://www.rescuetime.com/"
+        ],
+        "Community": [
+          "https://www.reddit.com/r/productivity/",
+          "https://www.linkedin.com/groups/85659/"
+        ]
+      },
+      "problem solving": {
+        "Platforms": [
+          "https://www.coursera.org/learn/problem-solving",
+          "https://www.edx.org/course/problem-solving-and-critical-thinking-skills"
+        ],
+        "Books": [
+          "https://www.goodreads.com/book/show/9441.How_to_Solve_It",
+          "https://www.amazon.com/Think-Smart-Problem-Solving-Critical/dp/1956519102"
+        ],
+        "Practice": [
+          "https://brilliant.org/",
+          "https://www.rasmussen.edu/student-experience/college-life/critical-thinking-skills-to-succeed/"
+        ],
+        "Community": [
+          "https://www.reddit.com/r/problem_solving/",
+          "https://www.linkedin.com/groups/74184/"
+        ]
+      },
+      "creativity": {
+        "Platforms": [
+          "https://www.coursera.org/learn/creative-thinking",
+          "https://www.skillshare.com/browse/creativity"
+        ],
+        "Books": [
+          "https://www.goodreads.com/book/show/7624.Steal_Like_an_Artist",
+          "https://www.amazon.com/Creative-Confidence-Unleashing-Potential-Within/dp/038534936X"
+        ],
+        "Practice": [
+          "https://www.creativitygames.net/",
+          "https://www.ideou.com/blogs/inspiration/8-creative-exercises"
+        ],
+        "Community": [
+          "https://www.reddit.com/r/creativity/",
+          "https://www.linkedin.com/groups/1252827/"
+        ]
+      },
+      "adaptability": {
+        "Platforms": [
+          "https://www.coursera.org/learn/adaptability-in-the-workplace",
+          "https://www.udemy.com/course/adaptability-quotient/"
+        ],
+        "Practice": [
+          "https://www.skillsyouneed.com/ps/adaptability.html"
+        ],
+        "Books": [
+          "https://www.goodreads.com/book/show/44767458-adaptability"
+        ]
+      },
+      "work ethic": {
+        "Platforms": [
+          "https://www.udemy.com/course/work-ethic-and-professionalism/",
+          "https://www.skillshare.com/en/browse/work-ethic"
+        ],
+        "Articles": [
+          "https://hbr.org/2020/07/what-it-means-to-have-good-work-ethic"
+        ]
+      },
+      "conflict resolution": {
+        "Platforms": [
+          "https://www.coursera.org/learn/conflict-resolution-skills",
+          "https://www.udemy.com/course/conflict-management/"
+        ],
+        "Books": [
+          "https://www.goodreads.com/book/show/108399.Conflict_Resolution",
+          "https://www.amazon.com/Crucial-Conversations-Talking-Stakes-Second/dp/0071771328"
+        ]
+      },
+      "networking skills": {
+        "Platforms": [
+          "https://www.linkedin.com/learning/learning-personal-networking",
+          "https://www.udemy.com/course/networking-for-career-success/"
+        ],
+        "Books": [
+          "https://www.goodreads.com/book/show/3228917-never-eat-alone"
+        ]
+      },
+      "decision making": {
+        "Platforms": [
+          "https://www.edx.org/course/decision-making-strategies",
+          "https://www.coursera.org/learn/decision-making-mindsets"
+        ],
+        "Books": [
+          "https://www.goodreads.com/book/show/23395758-decision-making",
+          "https://www.amazon.com/Decisive-Make-Better-Choices-Life/dp/0307956393"
+        ]
+      },
+      "resilience management": {
+        "Platforms": [
+          "https://www.coursera.org/learn/resilience-skills",
+          "https://www.headspace.com/",
+          "https://www.calm.com/"
+        ],
+        "Books": [
+          "https://www.goodreads.com/book/show/25614932-the-upside-of-stress",
+          "https://www.amazon.com/Resilience-Science-Mastering-Greatest-Challenges/dp/0199756504"
+        ]
+      },
+      "mindfulness": {
+        "Platforms": [
+          "https://www.coursera.org/learn/mindfulness",
+          "https://www.udemy.com/course/mindfulness-practices/"
+        ],
+        "Apps": [
+          "https://www.headspace.com/",
+          "https://www.calm.com/"
+        ]
+      }
+}
